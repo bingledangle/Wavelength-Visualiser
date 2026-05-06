@@ -5,3 +5,5 @@ One day I was looking at the number `500 nm`, which referred to a wavelength of 
 
 # How to run
 Run the !RUN.vbs file.
+
+(also works only on windows for now)
