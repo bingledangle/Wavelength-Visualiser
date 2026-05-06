@@ -1,0 +1,1 @@
+CreateObject("Wscript.Shell").Run "run_helper.bat",0,True
